@@ -1,0 +1,1 @@
+The following is documentation on launching the miner from a new AWS Linux box.  It was written for the non-technical audience
