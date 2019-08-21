@@ -18,7 +18,7 @@ Create and update the following three variables within the config.json file:
 * publicAddress: (note no “0x” prefix)
 * privateKey: (note no “0x” prefix)
 
-config.json
+https://github.com/tellor-io/TellorMiner/blob/master/config.json
 
 *Download the most recent PSR.json file
 https://github.com/tellor-io/TellorMiner/blob/master/psr.json
