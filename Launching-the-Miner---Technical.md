@@ -20,7 +20,8 @@ Create and update the following three variables within the config.json file:
 
 https://github.com/tellor-io/TellorMiner/blob/master/config.json
 
-*Download the most recent PSR.json file
+*Download the most recent PSR.json file:
+
 https://github.com/tellor-io/TellorMiner/blob/master/psr.json
 
 Now you can run the miner:
