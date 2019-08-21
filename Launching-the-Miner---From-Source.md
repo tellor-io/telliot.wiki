@@ -29,10 +29,16 @@ run "go get -d ./TellorMiner"
 Now you're ready to build/test
 
 
-When building/testing, go into src/github.com/tellor-io/TellorMiner and run "go test ./<package-to-test> -config=<path to config>
-e.g.  go test -v ./tracker  
+When building/testing:
+
+`cd  src/github.com/tellor-io/TellorMiner `
+`go test ./<package-to-test> -config=<path to config>`
+`e.g.  go test -v ./tracker `
+ 
 or to run
-go run C:/company/code/go/src/github.com/tellor-io/TellorMiner/main.go -config=C:/company/code/go/src/github.com/tellor-io/TellorMiner/config.json
+
+`go run ./main.go -config=./config.json -psrPath=./psr.json`
+
 and it will test from there.
 
 
