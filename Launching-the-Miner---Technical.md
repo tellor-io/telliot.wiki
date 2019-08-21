@@ -30,15 +30,15 @@ Now you can run the miner:
 
 
 Required Flags
-* -psrPath
-* -config
+* -psrPath (path to your PSR file)
+* -config (path to your config file)
 
 Optional Flags
-* -miner 
-* -dataServer
-* -transfer -toAddress -amount
-* -deposit
-* -logConfig 
+* -miner (indicates to run the miner)
+* -dataServer (indicates to run the dataServer)
+* -transfer -toAddress -amount (do not run these with miner/dataServer)(indicates transfer, toAddress is Ethereum address and amount is number of Tributes (note 18 decimals))
+* -deposit (do not run these with miner/dataServer)(indicates to deposit 1000 tokens in the contract (note you must have 1000 Tributes in your account))
+* -logConfig (path to loggingConfig file if you want to save log output)
 
 
 
