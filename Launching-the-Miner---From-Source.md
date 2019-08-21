@@ -29,7 +29,7 @@ run "go get -d ./TellorMiner"
 Now you're ready to build/test
 
 
-When building/testing:
+**When building/testing:**
 
 `cd  src/github.com/tellor-io/TellorMiner `
 `go test ./<package-to-test> -config=<path to config>`
@@ -55,12 +55,12 @@ For running the file:
 
 Note it will kick off both the miner and the database
 
-To transfer tributes
+**To transfer tributes**
 
 `go run ./main.go -transfer -to=<0x...toaddress....> -amount=<number of tributes> -config=./config.json -psrPath=./psr2.json -logConfig=./loggingConfig.json`
 
 `e.g. go run ./main.go -transfer -to=0x2f51c4bf6b66634187214a695be6cdd344d4e9d1 -amount=100 -config=./config.json -psrPath=./psr2.json -logConfig=./loggingConfig.json`
 
-To deposit your stake initially (assuming you have 1000 Tributes)
+**To deposit your stake initially (assuming you have 1000 Tributes)**
 
 `go run ./main.go -deposit -config=./config.json -psrPath=./psr2.json -logConfig=./loggingConfig.json `
