@@ -12,11 +12,11 @@ wget https://github.com/tellor-io/TellorMiner/releases/latest/download/TellorMin
 
 ```
 
-* Create and update the following three variables within the config.json file:
+Create and update the following three variables within the config.json file:
 
-node_url: (enter your own infura / node address)
-publicAddress: (note no “0x” prefix)
-privateKey: (note no “0x” prefix)
+* node_url: (enter your own infura / node address)
+* publicAddress: (note no “0x” prefix)
+* privateKey: (note no “0x” prefix)
 
 config.json
 
@@ -25,7 +25,7 @@ https://github.com/tellor-io/TellorMiner/blob/master/psr.json
 
 Now you can run the miner:
 
-# ./TellorMiner -miner -dataServer -psrPath=./psr.json -config=./config.json -logConfig=./loggingconfig.json
+`./TellorMiner -miner -dataServer -psrPath=./psr.json -config=./config.json -logConfig=./loggingconfig.json`
 
 
 Required Flags
