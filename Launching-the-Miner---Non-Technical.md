@@ -200,3 +200,9 @@ wget https://github.com/tellor-io/TellorMiner/releases/latest/download/TellorMin
 pm2 restart all
 
 ```
+
+**To clear logs:
+
+rm -rf ~/.pm2/logs/*
+To empty database:  
+find /tmp -ctime +1 -exec rm -rf {} +
