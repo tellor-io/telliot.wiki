@@ -103,38 +103,8 @@ nano loggingConfig.json
 
 * Use the hot keys below to save loggingConfig.json and create psr.json:
 
-```bash
-Ctrl + o
-Enter
-Ctrl + x
+wget https://raw.githubusercontent.com/tellor-io/TellorMiner/master/psr.json
 
-nano psr.json
-
-```
-
-* Copy and paste the code below on the terminal to psr.json:
-
-```json
-{
-    "prespecifiedRequests":[
-        {
-            "requestID":1,
-            "apis":[
-                "json(https://api.gdax.com/products/ETH-USD/ticker).price"
-            ],
-            "transformation" : "value",
-            "granularity" : 1000
-        }
-    ]
-}
-```
-
-* Use the hot keys below to save psr.json:
-
-```bash
-Ctrl + o
-Enter
-Ctrl + x
 ```
 
 * Run the following commands from the terminal:
