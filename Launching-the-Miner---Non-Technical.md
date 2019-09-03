@@ -55,53 +55,18 @@ config.json
 }
 ```
 
-* Copy and paste the code into the terminal and use the hot keys below to save config.json and the nano command to create loggingConfig.json:
+* Copy and paste the code into the terminal and use the hot keys below to save config.json 
 
 ```bash
 Ctrl + o
 Enter
 Ctrl + x
-
-nano loggingConfig.json
-
 ```
 
-* Copy and paste the code below on the terminal to loggingConfig.json:
-
-```json
-[
-    {
-        "component": "config.Config",
-        "level": "INFO"
-    },
-    {
-        "component":"db.DB",
-        "level": "INFO"
-    },
-    {
-        "component": "rpc.client",
-        "level": "INFO"
-    },
-    {
-        "component": "rpc.ABICodec",
-        "level": "INFO"
-    },
-    {
-        "component": "rpc.mockClient",
-        "level": "INFO"
-    },
-    {
-        "component": "tracker.Top50Tracker",
-        "level": "INFO"
-    },
-    {
-        "component": "tracker.FetchDataTracker",
-        "level": "INFO"
-    }
-]
+* Now go and get the loggingConfig file and psr.json files
 ```
 
-* Use the hot keys below to save loggingConfig.json and create psr.json:
+wget https://raw.githubusercontent.com/tellor-io/TellorMiner/master/loggingConfig.json
 
 wget https://raw.githubusercontent.com/tellor-io/TellorMiner/master/psr.json
 
