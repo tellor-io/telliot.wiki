@@ -81,6 +81,11 @@ sudo apt install npm
 
 sudo npm i -g pm2
 
+chmod +x TellorMiner
+
+chmod +x runMiner.sh
+
+
 ./TellorMiner -deposit -psrPath=./psr.json -config=./config.json -logConfig=./loggingConfig.json
 
 nano ecosystem.config.js
