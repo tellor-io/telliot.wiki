@@ -38,7 +38,7 @@ Now you can run the miner:
 
 ### Config file options:
 
-'''	
+```
 
 * contractAddress (required) - address of TellorContract
 * nodeURL(required) - node URL (e.g https://mainnet.infura.io/bbbb or https://localhost:8545 if own node)
