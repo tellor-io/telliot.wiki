@@ -39,22 +39,25 @@ Now you can run the miner:
 ### Config file options:
 
 '''	
+
 * contractAddress (required) - address of TellorContract
 * nodeURL(required) - node URL (e.g https://mainnet.infura.io/bbbb or https://localhost:8545 if own node)
-* privateKey(required) - 
-* databaseURL(required) - 
-* publicAddress(required) - 
-* ethClientTimeout(required) - 
-* trackerSleepCycle(required) - 
-* trackers(required) - 
-* dbFile(required) - 
-* serverHost(required) - 
-* serverPort(required) - 
+* privateKey(required) - privateKey for your address (note, no 0x)
+* databaseURL(required) - where you are reading from for the server database (if hosted)
+* publicAddress(required) - public address for your miner (note, no 0x)
+* ethClientTimeout(required) - timeout for making requests from your node
+* trackerSleepCycle(required) - how often your database updates
+* trackers(required) - which pieces of the database you update
+* dbFile(required) - where you want to store your local database (if self-hosting)
+* serverHost(required) - location to host server
+* serverPort(required) - port to host server
 * fetchTimeout- timeout for requesting data from an API
 * requestData- Will your miner request Data if challenge is 0.  If yes, then you will addTip() to this number.  Enter a uint number representing request id to be requested (e.g. 2)
 * gasMultiplier - Multiplies the submitted gasPrice (e.g. 2 (will double gas costs))
 * gasMax - a max for the gas price in gwei (note: this max comes BEFORE the gas multiplier.  So a max gas cost of 10 gwei, can have gas prices up to 20 if gasMultiplier is 2)
-``
+
+```
+
 * To update Tellor miner run:
 ```bash
 wget https://github.com/tellor-io/TellorMiner/releases/latest/download/TellorMiner 
