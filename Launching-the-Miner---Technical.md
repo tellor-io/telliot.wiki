@@ -64,13 +64,13 @@ Now you can run the miner:
 
 ```
 
-* deposit()
-* transfer()
-* approve()
-* dispute()
-* vote()
-* requestStakingWithdrwaw()
-* withdraw()
+* deposit() - deposit your initial stake
+* transfer(_to,_amount) - transfer tokens from 
+* approve(_spender,_amount) - approve a party to spend your tokens
+* dispute(_requestId,_timestamp,_minerIndex) - dispute a requestID, blocktimestamp (unix time), minerIndex (sorted miners)
+* vote(_disputeId, _supportsDispute) - vote on a given dispute
+* requestStakingWithdrwaw() - request Staking withdraw (you cannot mine after you run this)
+* withdraw() - run this 7 days after requesting a withdraw.  Your 1000 tokens will be unlocked for transferring
 
 example commands:
 ./TellorMiner -deposit -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
