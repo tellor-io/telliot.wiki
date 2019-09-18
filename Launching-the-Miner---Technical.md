@@ -58,6 +58,36 @@ Now you can run the miner:
 
 ```
 
+
+
+### Commands from the miner:
+
+```
+
+* deposit()
+* transfer()
+* approve()
+* dispute()
+* vote()
+* requestStakingWithdrwaw()
+* withdraw()
+
+example commands:
+./TellorMiner -deposit -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -transfer -to=0x538d278e05a35c96bcdca1039e92c65b994256a0 -amount=1 -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -approve -to=0x538d278e05a35c96bcdca1039e92c65b994256a0 -amount=1 -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -vote -disputeId=2 -supportsDispute=false -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -dispute -requestId=14 -timestamp=1568779500 -minerIndex=2 -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -requestStakingWithdraw -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+./TellorMiner -withdraw -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
+
+
+
+
+```
+
+
+
 * To update Tellor miner run:
 ```bash
 wget https://github.com/tellor-io/TellorMiner/releases/latest/download/TellorMiner 
