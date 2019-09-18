@@ -81,9 +81,6 @@ example commands:
 ./TellorMiner -requestStakingWithdraw -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
 ./TellorMiner -withdraw -config=./myconfig.json -psrPath=./psr.json -logConfig=./loggingConfig.json
 
-
-
-
 ```
 
 
