@@ -115,7 +115,7 @@ runMiner.sh
 
 ```bash
 #!/bin/sh
-$HOME/TellorMiner -config=$HOME/config.json -miner -dataServer -psrPath=$HOME/psr.json
+$HOME/TellorMiner -config=$HOME/config.json -miner -dataServer -psrPath=$HOME/psr.json -logConfig=$HOME/loggingConfig.json
 ```
 
 * Use the hot keys below to save the ecosystem.config.js and create ecosystem.config.js:
